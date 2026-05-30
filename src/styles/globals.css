@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  min-height: 100%;
+  background: #ffffff;
+}
+
+body {
+  min-height: 100%;
+  margin: 0;
+  background: #ffffff;
+  color: #0a0b0d;
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer components {
+  .display-hero {
+    @apply font-display text-[40px] font-normal leading-none tracking-[-1px];
+  }
+
+  .display-section {
+    @apply font-display text-[22px] font-normal leading-tight tracking-[-0.5px];
+  }
+
+  .title-md {
+    @apply text-[18px] font-semibold leading-[1.33] tracking-normal;
+  }
+
+  .body-md {
+    @apply text-[16px] font-normal leading-[1.5] tracking-normal;
+  }
+
+  .caption {
+    @apply text-[13px] font-normal leading-[1.5] tracking-normal;
+  }
+}
